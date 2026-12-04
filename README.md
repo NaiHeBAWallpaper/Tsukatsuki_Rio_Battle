@@ -1,3 +1,5 @@
+![Tsukatsuki Rio (Battle) wallpaper preview](assets/loading.jpg)
+
 # Tsukatsuki Rio (Battle)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
